@@ -1,5 +1,5 @@
 // Aula360: guarda la app en la tablet para que abra sin internet.
-const CACHE = "aula360-e54e46739a";
+const CACHE = "aula360-884ad320f8";
 const ARCHIVOS = ["./", "index.html", "manifest.webmanifest", "icono.svg", "icono-192.png", "icono-512.png", "icono-maskable-512.png", "icono-apple-180.png"];
 let inicio = 0, primera = true;
 self.addEventListener("install", (e) => {
